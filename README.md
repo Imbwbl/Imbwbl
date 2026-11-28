@@ -9,7 +9,7 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/ab8357886215e70d38a3a53b215e4862e900279d">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/3b41c93ffbc17d261ed89f06774ee2e806c90be5">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
  <h3>Committed on 28 November 2026 by github-actions[bot]</h3>
  </div>
@@ -67,28 +67,28 @@
     <summary><b> 🎧 Recently Played Music</b></summary>
     <br />
     <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/2a96cbd8b46e442fc41c2b86b821562f.png" height='100%' align='left'/>
- CR4ZY CR4ZY GU1T4R 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/9a4d3bea9fb7100131a2613ad68cee14.jpg" height='100%' align='left'/>
+ SATO 
 <br/> 
-CR4ZY CR4ZY GU1T4R 
+BLISS 
 <br/> 
-GU1T4R
+Mairo
 </div>
 <br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/2a96cbd8b46e442fc41c2b86b821562f.png" height='100%' align='left'/>
- BZTGRMR 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/9a4d3bea9fb7100131a2613ad68cee14.jpg" height='100%' align='left'/>
+ ERA 
 <br/> 
-Z̵̻̮͔̣͉̻͈̹͚͕͌̈́̿̔̇̅̏͗͌͆̎͒̃̕͘͝0̷̢̢̢̛̛͚̪͙̞̱͈̖̮̹̲̞̠͉̭́̉̑̄̋̂͒̇̄́̌̀͘A̴̢̢̘͍̲̜̝̜̬̟̮̮̞̙̙̅̐͑ͅͅH̴̯͉̤̱͚̯͈͖̘͕̄́͆͑̂̈́̈̊̒̈̓͝͝͝0̸̖̹̜͚̻̜̖̘̻͓͙͐̏̽͑͆̈͊̽̅̌̕͜͝͠͝L̸̘̩̮͈͖̙͍̪͎͖̤̜̥̯̘̰̈́Ĩ̴͙̟̣̤͕̗̥͙͊̏̚Ć̴̛̣̠̼̞͎͍̻͎͙̣̖̥͈̘̈́̀͂͋̊̾͋̀̂̽̓͘͠ 
+BLISS 
 <br/> 
-GU1T4R
+Mairo
 </div>
 <br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/9b1d1d6238d4ab0e9f28946fa6c62f8d.jpg" height='100%' align='left'/>
- OC LAKATA 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/6f6a0582c019fe89432df4333de5c333.jpg" height='100%' align='left'/>
+ eritriste 
 <br/> 
-MUSICINTHESTUD vol.1 
+Rougemort 
 <br/> 
-GU1T4R
+Mairo
 </div>
 <br clear='all' /><br /> 
 </details>
