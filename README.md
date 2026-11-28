@@ -9,7 +9,7 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/a7d85f7954bb8cfcd67347c94503e05e4472f4bc">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/ab8357886215e70d38a3a53b215e4862e900279d">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
  <h3>Committed on 28 November 2026 by github-actions[bot]</h3>
  </div>
@@ -66,5 +66,29 @@
 <details>
     <summary><b> 🎧 Recently Played Music</b></summary>
     <br />
-    
+    <div>
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/2a96cbd8b46e442fc41c2b86b821562f.png" height='100%' align='left'/>
+ CR4ZY CR4ZY GU1T4R 
+<br/> 
+CR4ZY CR4ZY GU1T4R 
+<br/> 
+GU1T4R
+</div>
+<br clear='all' /><br /> <div>
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/2a96cbd8b46e442fc41c2b86b821562f.png" height='100%' align='left'/>
+ BZTGRMR 
+<br/> 
+Z̵̻̮͔̣͉̻͈̹͚͕͌̈́̿̔̇̅̏͗͌͆̎͒̃̕͘͝0̷̢̢̢̛̛͚̪͙̞̱͈̖̮̹̲̞̠͉̭́̉̑̄̋̂͒̇̄́̌̀͘A̴̢̢̘͍̲̜̝̜̬̟̮̮̞̙̙̅̐͑ͅͅH̴̯͉̤̱͚̯͈͖̘͕̄́͆͑̂̈́̈̊̒̈̓͝͝͝0̸̖̹̜͚̻̜̖̘̻͓͙͐̏̽͑͆̈͊̽̅̌̕͜͝͠͝L̸̘̩̮͈͖̙͍̪͎͖̤̜̥̯̘̰̈́Ĩ̴͙̟̣̤͕̗̥͙͊̏̚Ć̴̛̣̠̼̞͎͍̻͎͙̣̖̥͈̘̈́̀͂͋̊̾͋̀̂̽̓͘͠ 
+<br/> 
+GU1T4R
+</div>
+<br clear='all' /><br /> <div>
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/9b1d1d6238d4ab0e9f28946fa6c62f8d.jpg" height='100%' align='left'/>
+ OC LAKATA 
+<br/> 
+MUSICINTHESTUD vol.1 
+<br/> 
+GU1T4R
+</div>
+<br clear='all' /><br /> 
 </details>
