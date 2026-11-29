@@ -9,7 +9,7 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/0b0c7bac8f85a9a35549b1e97c45feb0e905c411">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/80c489e12544e7e0305cd5881227fbba102d155f">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
  <h3>Committed on 29 November 2026 by github-actions[bot]</h3>
  </div>
@@ -67,28 +67,28 @@
     <summary><b> 🎧 Recently Played Music</b></summary>
     <br />
     <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/1e1f0bcff8ddb1f2f44f8ac6d5f5b168.jpg" height='100%' align='left'/>
- aaa 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/2488a90d95c6fbc00ac5e5cd5379f188.png" height='100%' align='left'/>
+ FFFF 
 <br/> 
-don dada mixtape vol 1 
+FFFF 
 <br/> 
-Alpha Wann
+Caballero
 </div>
 <br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/1e1f0bcff8ddb1f2f44f8ac6d5f5b168.jpg" height='100%' align='left'/>
- 3095 pt2 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/2488a90d95c6fbc00ac5e5cd5379f188.png" height='100%' align='left'/>
+ FFFF 
 <br/> 
-don dada mixtape vol 1 
+FFFF 
 <br/> 
-Alpha Wann
+Caballero
 </div>
 <br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/de0f51b75fb62542034141e77a69db1d.jpg" height='100%' align='left'/>
- R5 et Murcielago 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/2a96cbd8b46e442fc41c2b86b821562f.png" height='100%' align='left'/>
+ ISUZU 
 <br/> 
-Alph Lauren 3 
+ISUZU 
 <br/> 
-Alpha Wann
+TH
 </div>
 <br clear='all' /><br /> 
 </details>
