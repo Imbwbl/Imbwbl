@@ -9,7 +9,7 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/80c489e12544e7e0305cd5881227fbba102d155f">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/f08d53bc84bfd0ee639a6ad22b56efa194d60026">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
  <h3>Committed on 29 November 2026 by github-actions[bot]</h3>
  </div>
@@ -67,28 +67,28 @@
     <summary><b> 🎧 Recently Played Music</b></summary>
     <br />
     <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/2488a90d95c6fbc00ac5e5cd5379f188.png" height='100%' align='left'/>
- FFFF 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/de0f51b75fb62542034141e77a69db1d.jpg" height='100%' align='left'/>
+ Saint-Domingue 
 <br/> 
-FFFF 
+Alph Lauren 3 
 <br/> 
-Caballero
+Alpha Wann
 </div>
 <br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/2488a90d95c6fbc00ac5e5cd5379f188.png" height='100%' align='left'/>
- FFFF 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/ead0689e86301937557a5d015a54a9e3.jpg" height='100%' align='left'/>
+ Barcelone 
 <br/> 
-FFFF 
+Alph Lauren 2 
 <br/> 
-Caballero
+Alpha Wann
 </div>
 <br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/2a96cbd8b46e442fc41c2b86b821562f.png" height='100%' align='left'/>
- ISUZU 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/d2b7131dd90414927ddfed5c23335ed2.jpg" height='100%' align='left'/>
+ T'as capté 
 <br/> 
-ISUZU 
+Etat d'esprit 
 <br/> 
-TH
+S.Pri Noir
 </div>
 <br clear='all' /><br /> 
 </details>
