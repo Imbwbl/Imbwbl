@@ -9,9 +9,9 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/f08d53bc84bfd0ee639a6ad22b56efa194d60026">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/15c636f575b8b3bbf6f266bf087162262d4d0982">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
- <h3>Committed on 29 November 2026 by github-actions[bot]</h3>
+ <h3>Committed on 30 November 2026 by github-actions[bot]</h3>
  </div>
 <div>
  <h2><a href="https://github.com/Imbwbl/murcott/commit/2576c00dce080dc196d4cbbb78c7621c0a528466">⚡️ perf: Load songs once at startup in MurcottApp</a></h2>
@@ -67,28 +67,28 @@
     <summary><b> 🎧 Recently Played Music</b></summary>
     <br />
     <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/de0f51b75fb62542034141e77a69db1d.jpg" height='100%' align='left'/>
- Saint-Domingue 
-<br/> 
-Alph Lauren 3 
-<br/> 
-Alpha Wann
-</div>
-<br clear='all' /><br /> <div>
 <img src="https://lastfm-img.freetls.fastly.net/i/u/174s/ead0689e86301937557a5d015a54a9e3.jpg" height='100%' align='left'/>
- Barcelone 
+ Protocole 
 <br/> 
 Alph Lauren 2 
 <br/> 
 Alpha Wann
 </div>
 <br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/d2b7131dd90414927ddfed5c23335ed2.jpg" height='100%' align='left'/>
- T'as capté 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/6ec56605f50c4f2f8f49d95b1b93f5a6.jpg" height='100%' align='left'/>
+ Formule 1 (feat. Alpha Wann) 
 <br/> 
-Etat d'esprit 
+TVX 
 <br/> 
-S.Pri Noir
+stavo
+</div>
+<br clear='all' /><br /> <div>
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/ec2534943d43ac095136cc55db0eed1a.jpg" height='100%' align='left'/>
+ Panorama 
+<br/> 
+Memoria 
+<br/> 
+Jazzy Bazz
 </div>
 <br clear='all' /><br /> 
 </details>
