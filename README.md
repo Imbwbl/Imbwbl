@@ -9,7 +9,7 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/15c636f575b8b3bbf6f266bf087162262d4d0982">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/1a9b7b0d8a25d75286d2e267f2fbff27dcb77450">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
  <h3>Committed on 30 November 2026 by github-actions[bot]</h3>
  </div>
@@ -67,28 +67,28 @@
     <summary><b> 🎧 Recently Played Music</b></summary>
     <br />
     <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/ead0689e86301937557a5d015a54a9e3.jpg" height='100%' align='left'/>
- Protocole 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/1bd40abbf68de5b83b6427696cc064ce.jpg" height='100%' align='left'/>
+ Islam Slimani 
 <br/> 
-Alph Lauren 2 
+Rêve d'un rouilleur 
 <br/> 
-Alpha Wann
+Okis
 </div>
 <br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/6ec56605f50c4f2f8f49d95b1b93f5a6.jpg" height='100%' align='left'/>
- Formule 1 (feat. Alpha Wann) 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/fabaa77e8fc2a4e1808ed6c79e04a331.jpg" height='100%' align='left'/>
+ Bougies 
 <br/> 
-TVX 
+Balle d'argent 
 <br/> 
-stavo
+Absolem
 </div>
 <br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/ec2534943d43ac095136cc55db0eed1a.jpg" height='100%' align='left'/>
- Panorama 
+<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/ce7e3fc4255f49c07338f04ba6ccf693.jpg" height='100%' align='left'/>
+ 15K 
 <br/> 
-Memoria 
+Bitume Caviar (vol.2) 
 <br/> 
-Jazzy Bazz
+Isha
 </div>
 <br clear='all' /><br /> 
 </details>
