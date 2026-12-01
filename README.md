@@ -9,9 +9,9 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/1a9b7b0d8a25d75286d2e267f2fbff27dcb77450">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/57d4807d39bb9761353df62ca82ab09fc0f4ef13">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
- <h3>Committed on 30 November 2026 by github-actions[bot]</h3>
+ <h3>Committed on 01 December 2026 by github-actions[bot]</h3>
  </div>
 <div>
  <h2><a href="https://github.com/Imbwbl/murcott/commit/2576c00dce080dc196d4cbbb78c7621c0a528466">⚡️ perf: Load songs once at startup in MurcottApp</a></h2>
@@ -66,29 +66,5 @@
 <details>
     <summary><b> 🎧 Recently Played Music</b></summary>
     <br />
-    <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/1bd40abbf68de5b83b6427696cc064ce.jpg" height='100%' align='left'/>
- Islam Slimani 
-<br/> 
-Rêve d'un rouilleur 
-<br/> 
-Okis
-</div>
-<br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/fabaa77e8fc2a4e1808ed6c79e04a331.jpg" height='100%' align='left'/>
- Bougies 
-<br/> 
-Balle d'argent 
-<br/> 
-Absolem
-</div>
-<br clear='all' /><br /> <div>
-<img src="https://lastfm-img.freetls.fastly.net/i/u/174s/ce7e3fc4255f49c07338f04ba6ccf693.jpg" height='100%' align='left'/>
- 15K 
-<br/> 
-Bitume Caviar (vol.2) 
-<br/> 
-Isha
-</div>
-<br clear='all' /><br /> 
+    
 </details>
