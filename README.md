@@ -9,7 +9,12 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/53770e8f8aca08d81ed9dece10245b278db38f5a">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/murcott/commit/fe0ad3fc3fd80213ebe7e560700c1ce67e19ae96">🎨 style: Format Rust source files with rustfmt</a></h2>
+ <h3>Repo: murcott</h3>
+ <h3>Committed on 09 December 2026 by bwbl</h3>
+ </div>
+<div>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/8c8cc710b0b8d19925a422532c9dd1df9fda3586">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
  <h3>Committed on 09 December 2026 by github-actions[bot]</h3>
  </div>
@@ -17,11 +22,6 @@
  <h2><a href="https://github.com/Gillian-LHorset/cicd-todo-app/commit/4d484eec198b68d6b08966effe7884928a39a700">fix(workflow): Retrait du run du backend lors de l'action github</a></h2>
  <h3>Repo: cicd-todo-app</h3>
  <h3>Committed on 07 December 2026 by Gillian-LHorset</h3>
- </div>
-<div>
- <h2><a href="https://github.com/Imbwbl/murcott/commit/c262e19088facaa7e2f75f390aded9e8897e2119">📝 docs: Link build workflow in README</a></h2>
- <h3>Repo: murcott</h3>
- <h3>Committed on 07 December 2026 by bwbl</h3>
  </div>
 </div>
 </details>
@@ -32,6 +32,11 @@
     <summary><b> 📦 View My Latest Pushed Project</b></summary>
     <br />
     <div align="center"><div>
+ <h2><a href="https://github.com/Imbwbl/murcott">murcott</a></h2>
+ <h3>Updated on 07 December 2026</h3>
+ <h3>stars: 1, forks: 0</h3>
+ <h3>language: Rust</h3>
+ </div><div>
  <h2><a href="https://github.com/Imbwbl/Imbwbl">Imbwbl</a></h2>
  <h3>Updated on 12 November 2026</h3>
  <h3>stars: 0, forks: 1</h3>
@@ -41,11 +46,6 @@
  <h3>Updated on 13 November 2026</h3>
  <h3>stars: 0, forks: 0</h3>
  <h3>language: Vue</h3>
- </div><div>
- <h2><a href="https://github.com/Imbwbl/murcott">murcott</a></h2>
- <h3>Updated on 07 December 2026</h3>
- <h3>stars: 1, forks: 0</h3>
- <h3>language: Rust</h3>
  </div></div>
 </details>
 
