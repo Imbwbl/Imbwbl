@@ -1,6 +1,6 @@
 <div align="center">
     <h1>Théophile</h1>
-    <p><i>Building with Vue, Rust, and TypeScript</i></p>
+    <p><i>Building with Rust, Vue, and TypeScript</i></p>
 </div>
 
 <br />
@@ -9,14 +9,14 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/fbd293134ba499a10eae680e496d304b61476411">:memo: update README.md</a></h2>
+ <h3>Repo: Imbwbl</h3>
+ <h3>Committed on 18 December 2026 by github-actions[bot]</h3>
+ </div>
+<div>
  <h2><a href="https://github.com/Gillian-LHorset/cicd-todo-app/commit/bd3042ad339730292436a2061eddd9dc89b5afdd">💚 ci: Run Jest tests, clean jobs and restrict deploy</a></h2>
  <h3>Repo: cicd-todo-app</h3>
  <h3>Committed on 18 December 2026 by bwbl</h3>
- </div>
-<div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/5ff01b576e122f07b8795520c2d7baa2349d438f">:memo: update README.md</a></h2>
- <h3>Repo: Imbwbl</h3>
- <h3>Committed on 18 December 2026 by github-actions[bot]</h3>
  </div>
 <div>
  <h2><a href="https://github.com/Imbwbl/murcott/commit/2fd43d4c0eb73a9cd3cf95cfbdab529e34efaa78">✨ feat: Populate library panel dynamically from songs</a></h2>
@@ -32,15 +32,15 @@
     <summary><b> 📦 View My Latest Pushed Project</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Gillian-LHorset/cicd-todo-app">cicd-todo-app</a></h2>
- <h3>Updated on 18 December 2026</h3>
- <h3>stars: 0, forks: 0</h3>
- <h3>language: Vue</h3>
- </div><div>
  <h2><a href="https://github.com/Imbwbl/Imbwbl">Imbwbl</a></h2>
  <h3>Updated on 12 November 2026</h3>
  <h3>stars: 0, forks: 1</h3>
  <h3>language: Rust</h3>
+ </div><div>
+ <h2><a href="https://github.com/Gillian-LHorset/cicd-todo-app">cicd-todo-app</a></h2>
+ <h3>Updated on 18 December 2026</h3>
+ <h3>stars: 0, forks: 0</h3>
+ <h3>language: Vue</h3>
  </div><div>
  <h2><a href="https://github.com/Imbwbl/murcott">murcott</a></h2>
  <h3>Updated on 07 December 2026</h3>
