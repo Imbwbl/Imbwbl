@@ -9,12 +9,12 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/murcott/commit/f3ab04357ec94bf30591d339b1e73f42d8bd97f8">💥 network: Switch codec from CBOR to binary Protobuf</a></h2>
+ <h2><a href="https://github.com/Imbwbl/murcott/commit/eb78b5630cdbab70e7786f9aad3812144997b6bf">✨ ui: Browse remote music libraries by selecting peers</a></h2>
  <h3>Repo: murcott</h3>
  <h3>Committed on 23 December 2026 by bwbl</h3>
  </div>
 <div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/116a881dd6d036c7d97d88c80643f23ddef10e82">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/0d55f0ca518a185d151beafc4958b0aedac0084e">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
  <h3>Committed on 23 December 2026 by github-actions[bot]</h3>
  </div>
