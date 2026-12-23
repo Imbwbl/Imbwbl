@@ -9,7 +9,12 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/b127e7d16b72ccef70c00f89dba3e313650a43ee">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/murcott/commit/f3ab04357ec94bf30591d339b1e73f42d8bd97f8">💥 network: Switch codec from CBOR to binary Protobuf</a></h2>
+ <h3>Repo: murcott</h3>
+ <h3>Committed on 23 December 2026 by bwbl</h3>
+ </div>
+<div>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/116a881dd6d036c7d97d88c80643f23ddef10e82">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
  <h3>Committed on 23 December 2026 by github-actions[bot]</h3>
  </div>
@@ -17,11 +22,6 @@
  <h2><a href="https://github.com/Gillian-LHorset/cicd-todo-app/commit/dbd21e032026ea8d308012ade7a952afb264afdc">📝 docs(jdt): Add Théophile work log</a></h2>
  <h3>Repo: cicd-todo-app</h3>
  <h3>Committed on 21 December 2026 by bwbl</h3>
- </div>
-<div>
- <h2><a href="https://github.com/Imbwbl/murcott/commit/2fd43d4c0eb73a9cd3cf95cfbdab529e34efaa78">✨ feat: Populate library panel dynamically from songs</a></h2>
- <h3>Repo: murcott</h3>
- <h3>Committed on 11 December 2026 by bwbl</h3>
  </div>
 </div>
 </details>
@@ -32,6 +32,11 @@
     <summary><b> 📦 View My Latest Pushed Project</b></summary>
     <br />
     <div align="center"><div>
+ <h2><a href="https://github.com/Imbwbl/murcott">murcott</a></h2>
+ <h3>Updated on 07 December 2026</h3>
+ <h3>stars: 1, forks: 1</h3>
+ <h3>language: Rust</h3>
+ </div><div>
  <h2><a href="https://github.com/Imbwbl/Imbwbl">Imbwbl</a></h2>
  <h3>Updated on 12 November 2026</h3>
  <h3>stars: 0, forks: 1</h3>
@@ -41,11 +46,6 @@
  <h3>Updated on 18 December 2026</h3>
  <h3>stars: 0, forks: 0</h3>
  <h3>language: Vue</h3>
- </div><div>
- <h2><a href="https://github.com/Imbwbl/murcott">murcott</a></h2>
- <h3>Updated on 07 December 2026</h3>
- <h3>stars: 1, forks: 1</h3>
- <h3>language: Rust</h3>
  </div></div>
 </details>
 
