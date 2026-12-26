@@ -9,12 +9,12 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/theking90000/Gregoire2Tours/commit/2d126f5be2f428e1618add193461c29ef016e19e">Record self-hosted web and Linux release checks</a></h2>
+ <h2><a href="https://github.com/theking90000/Gregoire2Tours/commit/76b5d1103e69bed21e194e5388d4d72ea536e030">Close C47 for 0.38.0 with in-flight bonus purchases</a></h2>
  <h3>Repo: Gregoire2Tours</h3>
  <h3>Committed on 26 December 2026 by theking90000</h3>
  </div>
 <div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/01fa11224272048b4be1bef0153e4b5b6af566c6">:memo: update README.md</a></h2>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/947fd52f2225536a2fa4aa675082f055888c7250">:memo: update README.md</a></h2>
  <h3>Repo: Imbwbl</h3>
  <h3>Committed on 26 December 2026 by github-actions[bot]</h3>
  </div>
@@ -34,7 +34,7 @@
     <div align="center"><div>
  <h2><a href="https://github.com/theking90000/Gregoire2Tours">Gregoire2Tours</a></h2>
  <h3>Updated on 26 December 2026</h3>
- <h3>stars: 3, forks: 1</h3>
+ <h3>stars: 4, forks: 1</h3>
  <h3>language: C++</h3>
  </div><div>
  <h2><a href="https://github.com/Imbwbl/Imbwbl">Imbwbl</a></h2>
