@@ -1,6 +1,6 @@
 <div align="center">
     <h1>Théophile</h1>
-    <p><i>Building with Rust, C++, and Vue</i></p>
+    <p><i>Building with C++, Rust, and Vue</i></p>
 </div>
 
 <br />
@@ -9,14 +9,14 @@
     <summary><b> ⚡ View My Latest Commits</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/730b4591691eb6c82d7a09df669877496273554a">:memo: update README.md</a></h2>
- <h3>Repo: Imbwbl</h3>
- <h3>Committed on 27 December 2026 by github-actions[bot]</h3>
+ <h2><a href="https://github.com/theking90000/Gregoire2Tours/commit/b8d914ae60dd29e07211d765d09933009228371a">Release guest scores and bonus gauge fixes in 0.42.0 and plan the tutorial review</a></h2>
+ <h3>Repo: Gregoire2Tours</h3>
+ <h3>Committed on 27 December 2026 by theking90000</h3>
  </div>
 <div>
- <h2><a href="https://github.com/theking90000/Gregoire2Tours/commit/801dec13c4778e34c15560092d1c7a5292742e6e">Draft C57 to carry a guest's best flight into the leaderboard at signup</a></h2>
- <h3>Repo: Gregoire2Tours</h3>
- <h3>Committed on 26 December 2026 by theking90000</h3>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl/commit/bf0c3eaf9fbf7349831205d8522df137e0eea266">:memo: update README.md</a></h2>
+ <h3>Repo: Imbwbl</h3>
+ <h3>Committed on 27 December 2026 by github-actions[bot]</h3>
  </div>
 <div>
  <h2><a href="https://github.com/Imbwbl/murcott/commit/eb78b5630cdbab70e7786f9aad3812144997b6bf">✨ ui: Browse remote music libraries by selecting peers</a></h2>
@@ -32,15 +32,15 @@
     <summary><b> 📦 View My Latest Pushed Project</b></summary>
     <br />
     <div align="center"><div>
- <h2><a href="https://github.com/Imbwbl/Imbwbl">Imbwbl</a></h2>
- <h3>Updated on 12 November 2026</h3>
- <h3>stars: 0, forks: 1</h3>
- <h3>language: Rust</h3>
- </div><div>
  <h2><a href="https://github.com/theking90000/Gregoire2Tours">Gregoire2Tours</a></h2>
  <h3>Updated on 26 December 2026</h3>
  <h3>stars: 4, forks: 1</h3>
  <h3>language: C++</h3>
+ </div><div>
+ <h2><a href="https://github.com/Imbwbl/Imbwbl">Imbwbl</a></h2>
+ <h3>Updated on 12 November 2026</h3>
+ <h3>stars: 0, forks: 1</h3>
+ <h3>language: Rust</h3>
  </div><div>
  <h2><a href="https://github.com/Imbwbl/murcott">murcott</a></h2>
  <h3>Updated on 07 December 2026</h3>
